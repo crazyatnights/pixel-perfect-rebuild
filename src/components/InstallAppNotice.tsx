@@ -61,7 +61,7 @@ export default function InstallAppNotice() {
         <img src="/icons/app-192.png" alt="BBVA Demo" width={48} height={48} className="shrink-0 rounded-lg" />
         <div className="min-w-0">
           <h2 className="text-base font-bold">Instala la app en tu móvil</h2>
-          <p className="mt-1 text-sm text-muted-foreground">BBVA Demo · Acceso desde tu pantalla de inicio.</p>
+          <p className="mt-1 text-sm text-muted-foreground">BBVA · Acceso desde tu pantalla de inicio.</p>
         </div>
       </div>
       <Button variant="ghost" size="icon" aria-label="Cerrar aviso de instalación" onClick={() => setDismissed(true)} className="absolute right-1 top-1"><X /></Button>
