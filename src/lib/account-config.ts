@@ -6,16 +6,16 @@
 
 export const ACCOUNT_CONFIG = {
   /** Full name of the account owner */
-  ownerName: 'HUGO ARMANDO CASTANEDA DIAZ',
+  ownerName: 'ION ALEJANDRO OPRESCU',
 
   /** First name used on the login greeting */
-  loginDisplayName: 'Hugo Armando',
+  loginDisplayName: 'ION ALEJANDRO OPRESCU',
 
   /** Initials shown on the avatar badge */
-  initials: 'MI',
+  initials: 'IO',
 
   /** Login initials (may differ from card initials) */
-  loginInitials: 'JA',
+  loginInitials: 'IO',
 
   /** Account number suffix shown in the UI */
   accountSuffix: '7925',
