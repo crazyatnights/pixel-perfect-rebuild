@@ -12,7 +12,7 @@ const SplashScreen = ({ onFinish }: { onFinish: () => void }) => {
   return (
     <div
       className="min-h-screen max-w-md mx-auto flex items-center justify-center"
-      style={{ backgroundColor: '#072146' }}
+      style={{ backgroundColor: '#11458f' }}
     >
       <img src={bbvaLogo} alt="BBVA" className="w-36 h-auto" />
     </div>
