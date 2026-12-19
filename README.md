@@ -54,11 +54,11 @@ npm run dev
 
 This project is built with:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+- HTML
+- CSS
+- Vanilla JavaScript modules
+- Vite for local development and production packaging
+- jsPDF for account-statement downloads
 
 ## How can I deploy this project?
 

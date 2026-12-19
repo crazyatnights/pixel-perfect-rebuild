@@ -1,4 +1,4 @@
-# Phone installation
-- [x] Add home-screen metadata and logo-derived phone icons.
-- [x] Add a mobile-only installation notice with browser-specific installation support.
-- [x] Test the installation notice and verify the phone layout.
+# Vanilla HTML, CSS and JavaScript conversion
+- [ ] Replace the React entry point and screens with HTML templates and vanilla JavaScript.
+- [ ] Convert styling, transactions, PDF statements and phone installation to plain CSS and JavaScript modules.
+- [ ] Replace React tests and verify login, account details, downloads and mobile installation.
