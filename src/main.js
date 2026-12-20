@@ -261,7 +261,7 @@ export function mountApp(root, { showSplash = true } = {}) {
   };
 
   function render() {
-    if (window.location.pathname !== '/') {
+    if (window.location.protocol !== 'file:' && !window.location.pathname.endsWith('/') && !window.location.pathname.endsWith('/index.html')) {
       root.innerHTML = `<main class="not-found"><div><h1>404</h1><p>Oops! Page not found</p><a href="/">Return to Home</a></div></main>`;
       return;
     }

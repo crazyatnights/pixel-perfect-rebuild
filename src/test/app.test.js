@@ -26,6 +26,16 @@ afterEach(() => {
 });
 
 describe('vanilla login', () => {
+  it.each(['/index.html', '/banking/', '/banking/index.html'])('opens the HTML entry at %s', (path) => {
+    window.history.replaceState({}, '', path);
+    try {
+      startApp();
+      expect(root.querySelector('#login-password')).not.toBeNull();
+    } finally {
+      window.history.replaceState({}, '', '/');
+    }
+  });
+
   it.each(['click', 'enter'])('blocks password 738188 via %s', (method) => {
     const input = startApp();
     enterPassword('738188');

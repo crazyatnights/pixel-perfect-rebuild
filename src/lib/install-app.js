@@ -1,4 +1,4 @@
-const appIcon = '/icons/app-192.png';
+const appIcon = new URL(window.location.protocol === 'file:' ? './public/icons/app-192.png' : './icons/app-192.png', document.baseURI).href;
 const INSTALL_DELAY = 3000;
 
 /** Mount the mobile-only home-screen installation notice. */

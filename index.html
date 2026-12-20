@@ -24,7 +24,34 @@
 
   <body>
     <div id="root"></div>
-    <script src="./vendor/jspdf.umd.min.js"></script>
-    <script type="module" src="./src/main.js"></script>
+    <script>
+      // Direct file opening cannot import browser modules. Use the local bundle instead.
+      const directFile = window.location.protocol === 'file:';
+      if (directFile) {
+        document.querySelectorAll('link[rel="icon"], link[rel="apple-touch-icon"], link[rel="manifest"]').forEach((link) => {
+          link.href = './public' + new URL(link.href).pathname;
+        });
+      }
+      window.appPdfReady = new Promise((resolve) => {
+        const pdf = document.createElement('script');
+        pdf.src = directFile ? './public/vendor/jspdf.umd.min.js' : './vendor/jspdf.umd.min.js';
+        pdf.onload = resolve;
+        pdf.onerror = resolve; // A missing PDF library must not prevent login.
+        document.head.appendChild(pdf);
+      });
+      if (directFile) {
+        window.appPdfReady.then(() => {
+          const app = document.createElement('script');
+          app.src = './public/standalone.js';
+          document.body.appendChild(app);
+        });
+      }
+    </script>
+    <script type="module">
+      if (window.location.protocol !== 'file:') {
+        await window.appPdfReady;
+        await import('./src/main.js');
+      }
+    </script>
   </body>
 </html>
