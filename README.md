@@ -60,6 +60,19 @@ This project is built with:
 - Vite for local development and production packaging
 - jsPDF for account-statement downloads
 
+## Application files
+
+- `index.html` loads the application.
+- `src/main.js` renders the screens and handles user interactions.
+- `src/styles.css` contains the complete application styling.
+- `src/lib/account-config.js` controls shared account and debit-card details.
+- `src/lib/custom-transactions.js` contains editable custom transactions and merchant names.
+- `src/lib/transactions.js` generates and merges transactions.
+- `src/lib/generate-statement-pdf.js` creates PDF account statements.
+- `src/lib/install-app.js` displays the phone installation notice.
+
+Run `npm run dev` for local development or `npm run build` for deployable static files in `dist`. The JavaScript modules use bundled assets and jsPDF, so serve the application through Vite rather than opening `index.html` directly from disk.
+
 ## How can I deploy this project?
 
 Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.

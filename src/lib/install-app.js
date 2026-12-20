@@ -4,7 +4,7 @@ const INSTALL_DELAY = 3000;
 /** Mount the mobile-only home-screen installation notice. */
 export function mountInstallNotice() {
   let installPrompt = null;
-  let installed = standaloneQuery.matches || Boolean(navigator.standalone);
+  let installed = window.matchMedia('(display-mode: standalone)').matches || Boolean(navigator.standalone);
   let dismissed = false;
   let ready = false;
   let instructions = false;
