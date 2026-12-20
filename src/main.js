@@ -1,9 +1,8 @@
-import './styles.css';
-import oceanBg from './assets/ocean-bg.jpg';
-import bbvaLogo from './assets/bbva-logo.png';
-import debitCard from './assets/debit.png';
-import bizumActionLogo from './assets/bizum.png';
-import bizumTransactionLogo from './assets/bizum.svg';
+const oceanBg = new URL('./assets/ocean-bg.jpg', import.meta.url).href;
+const bbvaLogo = new URL('./assets/bbva-logo.png', import.meta.url).href;
+const debitCard = new URL('./assets/debit.png', import.meta.url).href;
+const bizumActionLogo = new URL('./assets/bizum.png', import.meta.url).href;
+const bizumTransactionLogo = new URL('./assets/bizum.svg', import.meta.url).href;
 import { ACCOUNT_CONFIG } from './lib/account-config.js';
 import { generateTransactions } from './lib/transactions.js';
 import { generateStatementPDF } from './lib/generate-statement-pdf.js';

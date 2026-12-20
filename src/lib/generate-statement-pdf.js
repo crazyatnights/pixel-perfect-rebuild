@@ -1,4 +1,3 @@
-import jsPDF from 'jspdf';
 import { ACCOUNT_CONFIG } from './account-config.js';
 
 const NAVY = [18, 32, 63];
@@ -216,6 +215,7 @@ function drawPageNumber(doc, page, total) {
 }
 
 export function generateStatementPDF(transactions, balance, startDate, endDate) {
+  const { jsPDF } = window.jspdf;
   const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   const pageHeight = doc.internal.pageSize.getHeight();
   const sorted = [...transactions].sort((a, b) => a.date.getTime() - b.date.getTime());

@@ -71,7 +71,9 @@ This project is built with:
 - `src/lib/generate-statement-pdf.js` creates PDF account statements.
 - `src/lib/install-app.js` displays the phone installation notice.
 
-Run `npm run dev` for local development or `npm run build` for deployable static files in `dist`. The JavaScript modules use bundled assets and jsPDF, so serve the application through Vite rather than opening `index.html` directly from disk.
+Run `npm run dev` for local development or `npm run build` for deployable static files in `dist`. The app uses native browser modules and a local jsPDF script; no Vite runtime is required. Vite configuration is retained only for Lovable preview and publishing.
+
+For standalone hosting, copy `index.html`, the `src` folder (excluding `src/test`), and the **contents** of `public` into one folder. Serve that folder using any static HTTP server, for example `python3 -m http.server 8000`. No Node.js installation, dependency installation, or compilation is needed for that folder. Open `http://localhost:8000`. Browser modules require HTTP hosting, not double-clicking a file with a `file://` URL. Phone installation requires HTTPS on a publicly hosted site.
 
 ## How can I deploy this project?
 
